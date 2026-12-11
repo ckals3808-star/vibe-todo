@@ -21,13 +21,12 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 3. 완료: 목록을 보여 주고 번호를 골라 완료로 표시
 4. 삭제: 목록을 보여 주고 번호를 골라 삭제
 5. 종료
-6. 검색: 검색어를 입력받아 제목에 검색어가 들어간 할 일만 표로 출력 (원래 번호 유지, 영어 대소문자 무시, 빈 검색어는 무시)
 
 숫자가 아니거나 없는 번호를 입력하면 안내만 하고 메뉴로 돌아갑니다.
 
 ## 파일 구조
 
-- `main.py`: 프로그램 전체. `load_todos`/`save_todos`(파일 입출력), `show_todos`(표 출력), `choose_todo`(번호 입력과 검사, 완료·삭제가 같이 씀), `add_todo`/`complete_todo`/`delete_todo`/`search_todos`, `main`(메뉴 반복)
+- `main.py`: 프로그램 전체. `load_todos`/`save_todos`(파일 입출력), `show_todos`(표 출력), `choose_todo`(번호 입력과 검사, 완료·삭제가 같이 씀), `add_todo`/`complete_todo`/`delete_todo`, `main`(메뉴 반복)
 - `todos.json`: 할 일 데이터 (프로그램이 자동으로 만듦)
 - `pyproject.toml`, `uv.lock`: 의존성 목록. 외부 패키지는 `rich` 하나
 
