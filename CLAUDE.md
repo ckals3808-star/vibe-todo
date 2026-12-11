@@ -9,6 +9,8 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - 새 패키지를 설치하기 전에 왜 필요한지 먼저 알려 주세요.
 - 파이썬 실행은 `uv run`, 패키지 설치는 `uv add`를 사용하세요.
 - 사용자 입력을 받는 프로그램(`input()` 등)은 직접 실행하지 말고, 사용자가 실행할 명령만 알려 주세요.
+- 커밋 메시지는 한국어로, 무엇을 했는지 한 줄로 쓰세요.
+- 기능이 완성되고 동작을 확인하면, 커밋할지 사용자에게 물어보세요.
 
 ## 프로그램 기능
 
